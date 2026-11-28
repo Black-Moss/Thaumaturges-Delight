@@ -11,7 +11,7 @@ import com.leclowndu93150.thaumaturge.client.trait.MobTraitVisuals;
 import net.minecraft.world.item.crafting.*;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.ModList;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.RecipesReceivedEvent;
@@ -43,13 +43,12 @@ public final class ThaumaturgesDelightClient {
 
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        ModList.get()
-                .getModContainerById(ThaumaturgesDelight.MODID)
-                .ifPresent(container ->
-                        container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new));
-
         event.enqueueWork(() -> MobTraitVisuals.registerParticles(
                 TDMobTraits.GLUTTONOUS.getKey(), GluttonousTrait::gluttonous));
+    }
+
+    public ThaumaturgesDelightClient(ModContainer modContainer) {
+        modContainer.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
     }
 
     public static <I extends RecipeInput, T extends Recipe<I>> List<RecipeHolder<T>> byType(RecipeType<T> type) {
