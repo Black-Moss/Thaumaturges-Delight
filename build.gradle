@@ -107,6 +107,9 @@ dependencies {
     // Thaumaturge
     implementation "curse.maven:thaumaturge-1628024:${thaumaturge_id}"
 
+    // Thaumaturge Meme
+    implementation "curse.maven:thaumaturge-meme-1836882:${thaumaturge_meme_id}"
+
     // Farmer's Delight 26 Neo Ver
     implementation "curse.maven:farmers-delight-26-neo-ver-1699768:${farmers_delight_id}"
 
@@ -147,6 +150,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_description             : mod_description,
             lazycat_version             : lazycat_version,
             thaumaturge_version         : thaumaturge_version,
+            thaumaturge_meme_version    : thaumaturge_meme_version,
             farmers_delight_version     : farmers_delight_version,
             kaleidoscope_cookery_version: kaleidoscope_cookery_version
     ]
