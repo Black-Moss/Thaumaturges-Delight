@@ -22,7 +22,7 @@ public final class ModItemTagsProvider extends ItemTagsProvider {
     }
 
     @Override
-    protected void addTags(HolderLookup.@NonNull Provider provider) {
+    protected void addTags(HolderLookup.@NonNull Provider registries) {
         tag(CommonTags.Items.TOOLS_KNIFE)
                 .add(TDItems.BRASS_KNIFE.get())
                 .add(TDItems.THAUMIUM_KNIFE.get())

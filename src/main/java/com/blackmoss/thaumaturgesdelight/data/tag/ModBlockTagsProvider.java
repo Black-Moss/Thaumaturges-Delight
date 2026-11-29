@@ -20,7 +20,7 @@ public final class ModBlockTagsProvider extends BlockTagsProvider {
     }
 
     @Override
-    protected void addTags(HolderLookup.@NonNull Provider provider) {
+    protected void addTags(HolderLookup.@NonNull Provider registries) {
         //noinspection unchecked
         tag(ModTags.Blocks.HEAT_SOURCES)
                 .addTags(TTBlockTags.CRUCIBLE_HEAT_SOURCES);

@@ -18,7 +18,7 @@ public final class ModEntityTypeTagsProvider extends EntityTypeTagsProvider {
     }
 
     @Override
-    protected void addTags(HolderLookup.@NonNull Provider provider) {
+    protected void addTags(HolderLookup.@NonNull Provider registries) {
         tag(TDEntityTypeTags.COW)
                 .add(EntityType.COW);
 
