@@ -110,6 +110,9 @@ dependencies {
     // Farmer's Delight 26 Neo Ver
     implementation "curse.maven:farmers-delight-26-neo-ver-1699768:${farmers_delight_id}"
 
+    // Kaleidoscope Cooker Unofficial 26 Neo Ver
+    implementation "curse.maven:kaleidoscopecookery-unofficial-26-neo-ver-1705911:${kaleidoscope_cookery_id}"
+
     // JEI
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
@@ -133,18 +136,19 @@ dependencies {
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
     var replaceProperties = [
-            minecraft_version      : minecraft_version,
-            minecraft_version_range: minecraft_version_range,
-            neo_version            : neo_version,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_version            : mod_version,
-            mod_authors            : mod_authors,
-            mod_description        : mod_description,
-            lazycat_version        : lazycat_version,
-            thaumaturge_version    : thaumaturge_version,
-            farmers_delight_version: farmers_delight_version
+            minecraft_version           : minecraft_version,
+            minecraft_version_range     : minecraft_version_range,
+            neo_version                 : neo_version,
+            mod_id                      : mod_id,
+            mod_name                    : mod_name,
+            mod_license                 : mod_license,
+            mod_version                 : mod_version,
+            mod_authors                 : mod_authors,
+            mod_description             : mod_description,
+            lazycat_version             : lazycat_version,
+            thaumaturge_version         : thaumaturge_version,
+            farmers_delight_version     : farmers_delight_version,
+            kaleidoscope_cookery_version: kaleidoscope_cookery_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
