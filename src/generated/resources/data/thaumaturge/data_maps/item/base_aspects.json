@@ -2,7 +2,6 @@
   "values": {
     "#c:crops/cabbage": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
@@ -11,7 +10,6 @@
     ],
     "#c:crops/rice": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
@@ -20,11 +18,9 @@
     ],
     "#c:foods/cabbage": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:victus"
       }
     ],
@@ -35,11 +31,9 @@
     ],
     "#c:foods/onion": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:victus"
       },
       {
@@ -48,11 +42,9 @@
     ],
     "#c:foods/tomato": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:victus"
       }
     ],
@@ -74,7 +66,6 @@
         "aspect": "thaumaturge:bestia"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:aversio"
       },
       {
@@ -84,7 +75,6 @@
     ],
     "farmersdelight:rice_panicle": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
@@ -93,11 +83,9 @@
     ],
     "farmersdelight:rich_soil": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:terra"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:victus"
       }
     ],
@@ -108,11 +96,9 @@
     ],
     "farmersdelight:rotten_tomato": [
       {
-        "amount": 5,
         "aspect": "thaumaturge:herba"
       },
       {
-        "amount": 5,
         "aspect": "thaumaturge:mortuus"
       }
     ],

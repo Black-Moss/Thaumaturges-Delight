@@ -30,7 +30,7 @@ public final class TDCreativeModeTabs {
     static {
         THAUMATURGES_DELIGHT = CREATIVE_MODE_TABS.register(ThaumaturgesDelight.MODID,
                 () -> CreativeModeTab.builder()
-                        .title(Component.translatable("itemGroup.thaumaturgesdelight.thaumaturgesdelight"))
+                        .title(Component.translatable("item_group.thaumaturgesdelight.thaumaturgesdelight"))
                         .icon(() -> TDItems.ELEMENTAL_KNIFE.get().getDefaultInstance())
                         .displayItems((_, output) -> {
                             output.accept(TDItems.BRASS_KNIFE.get());
@@ -64,7 +64,7 @@ public final class TDCreativeModeTabs {
                         }).build());
         ASPECT_FOODS = CREATIVE_MODE_TABS.register("aspect_foods",
                 () -> CreativeModeTab.builder()
-                        .title(Component.translatable("itemGroup.thaumaturgesdelight.aspect_foods"))
+                        .title(Component.translatable("item_group.thaumaturgesdelight.aspect_foods"))
                         .icon(() -> ThaumaturgeUtils.aspectItem(
                                 Objects.requireNonNull(Minecraft.getInstance().level).registryAccess()
                                         .lookupOrThrow(IAspect.REGISTRY_KEY)
